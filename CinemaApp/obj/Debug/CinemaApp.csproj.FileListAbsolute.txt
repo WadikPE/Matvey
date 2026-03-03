@@ -1,0 +1,10 @@
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\bin\Debug\CinemaApp.exe.config
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\bin\Debug\CinemaApp.exe
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\bin\Debug\CinemaApp.pdb
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\obj\Debug\CinemaApp.csproj.AssemblyReference.cache
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\obj\Debug\CinemaApp.Properties.Resources.resources
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\obj\Debug\CinemaApp.csproj.GenerateResource.cache
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\obj\Debug\CinemaApp.csproj.CoreCompileInputs.cache
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\obj\Debug\CinemaApp.exe
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\obj\Debug\CinemaApp.pdb
+C:\Users\vadik\source\repos\CinemaApp\CinemaApp\obj\Debug\CinemaApp.AdminForm.resources
